@@ -1,101 +1,72 @@
-Sprint Goal
-The goal of Sprint 2 is to begin the main implementation stage of the project and deliver the first meaningful functional version of the e-scooter hiring system.
+# Sprint 2 Outcomes
 
-This sprint focuses on turning the preparation work from Sprint 1 into actual system features, technical structure, and the first working customer and manager flows.
+## Summary
 
-Sprint 2 Priorities
-The team agreed that the highest-priority tasks for Sprint 2 are:
+Sprint 2 is the first main implementation sprint of the project. Its purpose is to transform the preparation work from Sprint 1 into meaningful technical progress, code structure, and the first working product features.
 
-database schema design
-lightweight backend structure
-user registration and login
-scooter list and availability view
-booking creation flow
-booking history and booking summary
-issue reporting
-initial manager dashboard
-basic test case preparation
-Selected Backlog Focus
-The following backlog items are the most relevant for Sprint 2:
+This page should be updated during and at the end of Sprint 2 to reflect the team’s actual achievements.
 
-Support user accounts and user login
-View hire options and cost
-Book an e-scooter
-Store booking confirmation and display on demand
-Display scooter list availability
-Send short feedback for issues and faults
-Configure e-scooter details and costs
-View income-related information for management use
-Sprint 2 Deliverables
-By the end of Sprint 2, the team aims to produce:
+## Planned Focus
 
-an initial backend structure
-a first working booking flow
-a scooter availability view
-a basic issue reporting feature
-an initial manager-side dashboard
-documented test cases for key functionality
-updated GitHub issues, wiki pages, and meeting records
-System Design Direction
-Architecture
-The team intends to build a client-server application. Sprint 2 should establish the first practical version of this structure.
+The planned focus for Sprint 2 includes:
 
-The planned architecture includes:
+- database schema design
+- lightweight backend structure
+- user registration and login
+- scooter availability view
+- booking creation flow
+- booking summary and history
+- issue reporting
+- initial manager dashboard
+- basic test case preparation
 
-a customer-facing interface
-a manager-facing interface
-backend logic for users, scooters, bookings, and issues
-persistent storage for project data
-Data Model Direction
-The database design in Sprint 2 should cover at least:
+## Completed Work
 
-users
-scooters
-bookings
-reported issues
-pricing information
-The data model should be simple enough to implement within the sprint, but flexible enough to support later improvements in Sprint 3 and Sprint 4.
+Update this section during the sprint.
 
-Front-End Direction
-The front end should aim to make the core customer flow easy to demonstrate:
+- repository and planning materials from Sprint 1 have been carried forward into Sprint 2
+- Sprint 2 priorities and issue planning have been defined
 
-register or log in
-view scooters
-create a booking
-view booking information
-report an issue
-The manager-side interface should provide:
+## Work In Progress
 
-booking summary
-revenue summary
-fleet availability summary
-issue summary
-Testing Direction
-Sprint 2 should begin structured testing rather than leaving testing until the final stage.
+Update this section as implementation progresses.
 
-The first test focus should include:
+- backend structure
+- booking flow
+- issue reporting
+- manager dashboard
+- testing preparation
 
-booking creation
-scooter availability updates
-issue submission
-basic account access flow
-Risks and Controls
-Risks
-the team may try to implement too many features too early
-technical choices may become too complex for the sprint timescale
-backend and frontend work may become disconnected
-documentation may fall behind implementation
-Controls
-keep Sprint 2 focused on core features
-document technical decisions clearly
-use GitHub issues to track progress and ownership
-update meeting notes and wiki records regularly
-Planned Evidence for Sprint 2
-The team plans to record Sprint 2 progress through:
+## Issues and Challenges
 
-GitHub issue activity
-code commits and version control history
-updated wiki pages
-meeting records
-basic testing notes
-a working demo of core functionality
+This section should be updated with real sprint experience. Possible challenges to record include:
+
+- time management
+- technical complexity
+- integration between front end and back end
+- balancing implementation and documentation
+
+## Testing and Demo Status
+
+Update this section during the sprint.
+
+- initial test cases should be prepared for core booking-related functions
+- demo readiness should improve as core features become functional
+
+## Lessons Learned
+
+Complete this section near the end of Sprint 2.
+
+- document what worked well
+- document what slowed the team down
+- record changes needed for Sprint 3
+
+## Next Steps for Sprint 3
+
+At the end of Sprint 2, this section should be updated to describe what will be carried forward into Sprint 3. Likely next steps include:
+
+- end-booking or cancellation flow
+- manager issue handling
+- price configuration
+- more complete customer and manager views
+- expanded testing
