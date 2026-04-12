@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 1 : Sprint 1
 
 **Date:** 2026-04-09
 
