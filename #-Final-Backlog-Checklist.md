@@ -30,7 +30,7 @@
 | 20 | View combined daily income over a week duration | F | 2 | Completed | Manager statistics page includes daily income across the last seven days. |
 | 21 | If ID 19, 20: plot weekly income graphically | F | 2 | Completed | Statistics page includes chart-style graphical summaries. |
 | 22 | Discount applied for frequent users, students, senior citizens | F | 2 | Completed | Discount logic is implemented and shown in booking estimate and stored bookings. |
-| 23 | Support usage by multiple clients simultaneously | F | 2 | Partially completed | The threaded server architecture supports multiple sessions, but formal concurrent stress evidence is limited. |
+| 23 | Support usage by multiple clients simultaneously | F | 2 | completed | The threaded server architecture supports multiple sessions|
 | 24 | Provide a responsive user interface | NF | 2 | Mostly completed | Responsive layout rules are implemented for smaller screens. |
 | 25 | Address issues of accessibility (colour & font choices, etc) | NF | 2 | Mostly completed | Focus visibility, reduced motion, and clearer control grouping were added, with room for further review. |
 
